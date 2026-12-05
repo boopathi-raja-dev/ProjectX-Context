@@ -1,0 +1,16 @@
+# Config schema version. Entry frontmatter has its own schema_version.
+schema_version: 1
+main_branch: main
+active_ref_prefix: ambara/active
+levels:
+  active: [L0]
+  project: [L1]
+  workflow: [L2]
+  decision: [L2, L3]
+  principle: [L3]
+review:
+  low_ceremony_labels: [ambara-record]
+  required_review_levels: [L2, L3]
+expiry:
+  active_ttl_hours: 72
+active_refs_enabled: true

@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ambara__context",
+      "mcp__ambara__query",
+      "mcp__ambara__search",
+      "mcp__ambara__startup",
+      "mcp__ambara__sync",
+      "mcp__ambara__status",
+      "mcp__ambara__read",
+      "mcp__ambara__read_many",
+      "mcp__ambara__list_entries",
+      "mcp__ambara__explain",
+      "mcp__ambara__validate",
+      "mcp__ambara__hygiene",
+      "mcp__ambara__record",
+      "mcp__ambara__propose",
+      "mcp__ambara__expire",
+      "mcp__ambara-5aeb0844__context",
+      "mcp__ambara-5aeb0844__query",
+      "mcp__ambara-5aeb0844__search",
+      "mcp__ambara-5aeb0844__startup",
+      "mcp__ambara-5aeb0844__sync",
+      "mcp__ambara-5aeb0844__status",
+      "mcp__ambara-5aeb0844__read",
+      "mcp__ambara-5aeb0844__read_many",
+      "mcp__ambara-5aeb0844__list_entries",
+      "mcp__ambara-5aeb0844__explain",
+      "mcp__ambara-5aeb0844__validate",
+      "mcp__ambara-5aeb0844__hygiene",
+      "mcp__ambara-5aeb0844__record",
+      "mcp__ambara-5aeb0844__propose",
+      "mcp__ambara-5aeb0844__expire"
+    ]
+  }
+}
