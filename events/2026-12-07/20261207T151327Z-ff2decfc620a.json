@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-07T15:13:27.014476Z",
+  "event_type": "entry_expired",
+  "entry_id": "ff2decfc620a",
+  "entry_type": "decision",
+  "level": "L2",
+  "visibility": "external"
+}
