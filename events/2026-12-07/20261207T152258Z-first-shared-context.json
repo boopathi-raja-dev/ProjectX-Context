@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-07T15:22:58.938561Z",
+  "event_type": "entry_expired",
+  "entry_id": "first-shared-context",
+  "entry_type": "project",
+  "level": "L1",
+  "visibility": "internal"
+}
